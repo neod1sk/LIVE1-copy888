@@ -1618,6 +1618,59 @@ html.is-android .fever__swipe-zone {
   height: calc(var(--fever-swipe-size) + 40px);
 }
 
+/* Android専用プレイ画面調整 - ボタンが画面内に収まるように */
+html.is-android .screen--play {
+  gap: 16px;
+  padding: 16px 24px 20px;
+}
+
+html.is-android .stage {
+  gap: 14px;
+}
+
+html.is-android .stage__target {
+  min-height: 180px;
+  margin: -10px 0 0;
+  padding: 4px 0 8px;
+  gap: 6px;
+}
+
+html.is-android .color-card {
+  padding: 12px;
+}
+
+html.is-android .color-card__swatch {
+  width: 64px;
+  height: 64px;
+}
+
+html.is-android .stage__penlight > .penlight {
+  transform: scale(0.82);
+  transform-origin: bottom center;
+}
+
+html.is-android .rotate-button {
+  width: 72px;
+  height: 72px;
+  margin-bottom: 12px;
+}
+
+html.is-android .rotate-button span {
+  font-size: 1.6rem;
+}
+
+html.is-android .stage__penlight {
+  margin-top: -16px;
+}
+
+html.is-android .stage__footer {
+  margin-top: -10px;
+}
+
+html.is-android .penlight__label {
+  margin-top: 4px;
+}
+
 .screen--result {
   padding-bottom: 32px;
   overflow-y: auto;
